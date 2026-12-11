@@ -1,0 +1,11 @@
+guide_tsv_sha256 = 2d285998167d3472fccda4d7f71065082bc17cf4d2910894febf8cec12fd10e3
+mesa_provenance_sha256 = 2d285998167d3472fccda4d7f71065082bc17cf4d2910894febf8cec12fd10e3
+provenance_match = True
+guide_tsv_lines = 769
+guide_tsv_cols = 26
+mesa_pinned_lines = 769
+mesa_pinned_cols = 20
+guide_row_count = 768
+formats = {'8': 52, '6': 137, '7': 40, '1': 62, '3': 2, '2': 10, '11': 3, '0': 70, '9': 11, '10': 6, '4': 268, '5': 107}
+categories = {'atomic': 97, 'control-prefix': 20, 'memory-image': 138, 'scalar-alu': 119, 'sio-export': 17, 'vector-alu': 374, 'interpolation': 3}
+mesa_kh_exists = True size= 673726
